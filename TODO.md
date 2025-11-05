@@ -1,0 +1,7 @@
+- [x] Modify routes/users.js to allow authenticated users to GET /users, but filter results: admins see all, others see only themselves
+- [x] Add new route GET /users/staff in routes/users.js for fetching staff and admin users (requires Staff or Admin)
+- [x] Update client components (LeadManagement, ClientManagement, ProjectManagement) to use /users/staff for fetching staff instead of /users
+- [x] Update App.js to allow all authenticated users to access /users route
+- [x] Update UserManagement component to receive user prop and conditionally show/hide features based on role
+- [x] In UserManagement, for non-admins: hide create form, disable edit/delete buttons, show only their own user
+- [x] Add toast notifications to LeadManagement component for success and error messages on CRUD operations (create, update, delete, convert)
